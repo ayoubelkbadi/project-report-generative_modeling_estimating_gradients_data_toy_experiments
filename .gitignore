@@ -1,0 +1,7 @@
+*.gif
+*.pdf
+exp/
+.idea/
+__pycache__
+experiments/
+.vscode/
